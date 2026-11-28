@@ -6029,6 +6029,21 @@
       "store_number": "145",
       "created_at": "2026-11-28",
       "submitted_by": null
+    },
+    {
+      "id": 514,
+      "store": "Everett",
+      "state": "WA",
+      "animal": "Frog",
+      "name": null,
+      "notes": "If you find the frog, you get a lollipop.",
+      "photo": null,
+      "has_photo": false,
+      "retired": false,
+      "source_url": "User-submitted (11/28/2026)",
+      "store_number": "139",
+      "created_at": "2026-11-28",
+      "submitted_by": null
     }
   ]
 }
