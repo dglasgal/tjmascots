@@ -6059,6 +6059,21 @@
       "store_number": "260",
       "created_at": "2026-11-28",
       "submitted_by": null
+    },
+    {
+      "id": 516,
+      "store": "Oswego",
+      "state": "IL",
+      "animal": "Unicorn",
+      "name": null,
+      "notes": null,
+      "photo": null,
+      "has_photo": false,
+      "retired": false,
+      "source_url": "User-submitted (11/28/2026)",
+      "store_number": "861",
+      "created_at": "2026-11-28",
+      "submitted_by": null
     }
   ]
 }
