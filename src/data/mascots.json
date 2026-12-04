@@ -6089,6 +6089,21 @@
       "store_number": "704",
       "created_at": "2026-12-01",
       "submitted_by": null
+    },
+    {
+      "id": 518,
+      "store": "Alameda",
+      "state": "CA",
+      "animal": "Duck",
+      "name": "Howard and Jojo",
+      "notes": "Howard and Jojo are named in honor of two ducks who frequently hung outside the store (and sometimes walked in) around the time the location first opened",
+      "photo": "518.jpg",
+      "has_photo": true,
+      "retired": false,
+      "source_url": "User-submitted (12/04/2026)",
+      "store_number": "109",
+      "created_at": "2026-12-04",
+      "submitted_by": "An Alameda spotter"
     }
   ]
 }
